@@ -1,0 +1,19 @@
+{
+  "name": "author-metadata",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@expo-google-fonts/ibm-plex-mono": "^0.4.2",
+    "@expo-google-fonts/inter": "^0.4.3",
+    "@napi-rs/canvas": "^1.2.1",
+    "pdfjs-dist": "^4.6.82",
+    "pdfkit": "^0.21.0"
+  }
+}
